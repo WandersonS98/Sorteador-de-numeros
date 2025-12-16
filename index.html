@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sorteador de números</title>
+  </head>
+
+  <body>
+    <h1>Sorteador de números</h1>
+    <div class="container">
+      <div class="QTD">
+        <label>Quantidade de números</label>
+        <input id="quantidade" type="number" min="1" />
+      </div>
+
+      <div class="QTD">
+        <label class="numero">Sortear do número</label>
+        <input id="de" type="number" min="1" />
+      </div>
+
+      <div class="QTD">
+        <label>Até o número</label>
+        <input id="ate" type="number" min="2" />
+      </div>
+
+      <div class="QTD" id="resultado">
+        <label>Números sorteados: 0</label>
+      </div>
+
+      <button onclick="sortear()" id="btn-sortear" class="botao-sortear">
+        Sortear
+      </button>
+      <button onclick="reiniciar()" id="btn-limpar" class="botao-limpar">
+        Limpar
+      </button>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
